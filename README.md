@@ -9,8 +9,8 @@
 
 ### 👋 About Me
 
-<p>I am a data engineer who wants to connect the hidden value within data to changes in daily life.</p>
-<p>I'm particularly interested in building reliable data systems and continuously learning how to collect, process, and utilize data effectively.</p>
+<p>I'm a data engineer who turns the hidden value in data into real-world impact.</p>
+<p></p>I'm passionate about building reliable data systems, and I keep learning how to collect, process, and use data more effectively.</p>
 
 </div>
 
